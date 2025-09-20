@@ -40,7 +40,7 @@ Aqui você encontra meus projetos, estudos e experimentos nas áreas de *desenvo
 ---
 
 ## 📂 Projetos em destaque
-- 🥞 **[Panquecas da ZanZan](https://github.com/Vitor-Calixto/Panquecas-da-ZanZan)** – Site completo de vendas com carrinho, checkout e design responsivo  
+- 🥞 **[Panquecas da ZanZan](https://github.com/Vitor-Calixto/Panquecas-da-Zanzan-v2.1)** – Site completo de vendas com carrinho, checkout e design responsivo  
 
 ---
 
