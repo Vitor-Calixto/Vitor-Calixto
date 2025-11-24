@@ -9,7 +9,6 @@ Aqui você encontra meus projetos, estudos e experimentos nas áreas de *desenvo
 
 ## 👨‍💻 Sobre mim
 - 🌱 Atualmente aprendendo: *Spring Boot, PostgreSQL e Desenvolvimento Web*
-- 🎯 Objetivo: Criar soluções que unem *simplicidade, eficiência e impacto real*
 - 📚 Gosto de estudar *soft skills, comunicação e escrita reflexiva*
 - ⚡ Curiosidade: Também desenvolvo projetos de escrita e criação de conteúdo digital
 
